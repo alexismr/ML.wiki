@@ -1,4 +1,4 @@
-## cliente
+## Cliente
 ```
     "start": "concurrently \"npm run build \" \"webpack serve  --env environment=dev\"",
     "start-prod": "concurrently \"npm run webpack-production \" \"webpack serve  --env environment=prod\"",
@@ -35,7 +35,7 @@ npm run test //ejecuta set de pruebas
 npm run ject//ejecuta set de pruebas y permite opcoines de desarrollo
 npm run ject:coverage //genera reporte de coverage 
 ```
-## servidor
+## Servidor
 ```
     "build": "tsc",
     "start": "concurrently \"tsc --watch\" \"nodemon dist/src/index.js\"",
