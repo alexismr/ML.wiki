@@ -1,0 +1,34 @@
+## Estructura del proyecto
+- **ML**
+	- **Cliente** _React + Typescript + Webpack_
+
+		- **config** _Carpeta que contiene los archivos de configuración global_
+			- **endpoint.ts** _Contiene la configuración de Axios (url Endpoint)_
+			- **tsconfig.dev.json** _Configuración para ambiente desarrollo_
+			- **tsconfig.prod.json** _Configuración para ambiente produccion_
+			- **webpack.dev.js** _Configuración Webpack para ambiente desarrollo con devServer_
+			- **webpack.prod.js** _Configuración Webpack para ambiente produccion_
+		- **public** _Contiene archivos base_
+		- **src** _React application_
+			- **__mocks__** _Carpeta que contiene los Mock para los test_
+			- **__tests__** _Carpeta que contiene los test de los Hooks personalizados_
+			- **assets** _Carpeta que contiene los recurson estaticos de la aplicacion (img,css , fonts)_
+		         - **fonts** _funtes_
+		         - **img** _imagenes_
+		         - **styles** _Configuración de estilos globales Sass (_color ,_mixin , _breakpoint ,_sizevalues ,_variables)_
+			- **components** _Contiene los Componentes Principales_
+			- **hooks** _Carpeta que contien los Hooks personalizados_
+			- **model** _Carpeta que contien los Tipados de la aplicacion_
+			- **shared** _Carpeta que contien Recusrsos compartidos dentro de la Aplicación_
+			 - **components** _Carpeta que contien componentes compartidos_
+			 - **Router** _Archivo de Configuracion de Rutas_
+			- **App.tsx** _Componente Principal_
+		- **.eslintrc.json** _Archivo de Configuración Eslint rules_
+		- **generate-react-cli.json** _Configuración para crear componentes con CLI_
+		- **jest.config.js** _Configuración Jest_
+		- **modules.d.ts** _Configuración para TypeScript que permite hacer import de img y css_
+		- **package.json** _Archivo que contine todas las dependencias del proyecto y los scripts de ejecucion_
+		- **tsconfig.json** _Configuración base para TypeScript_
+		- **webpack.config.js** _Configuración Base para Webpack_
+ - **server**
+	- **config** _Carpeta que contiene la configuracion global_
