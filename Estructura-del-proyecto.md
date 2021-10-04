@@ -31,4 +31,18 @@
 		- **tsconfig.json** _Configuración base para TypeScript_
 		- **webpack.config.js** _Configuración Base para Webpack_
  - **server**
-	- **config** _Carpeta que contiene la configuracion global_
+   - **config** _Carpeta que contiene la configuracion global_
+	 - **config.ts** _Configuración endpoint https://api.mercadolibre.com/_
+	 - **swagger.json** _CConfiguración schema Swagger_
+   - **mock** _Carpeta que contiene datos de mock para las pruebas_
+   - **src** _Carpeta logica de la API_
+     - **model** _Carpeta que contien los Tipados de la aplicacion_
+     - **rutes** _Carpeta contiene la definicion de endpoint_
+     - **services** _Carpeta que contiene logica de la API_
+     - **utilities** _carpeta que contiene la logica comun de la aplicacion_
+   - **App.ts** _Archivo que contiene la configuracion del servidor_
+   - **index.ts** _archivo principal_
+   - **.eslintrc.yaml** _Configuracion Eslint_
+   - **package.json** _Contiene dependencias y script de ejecucion_
+   - **tsconfig.json** _Archivo de configuracion de typescript_
+
