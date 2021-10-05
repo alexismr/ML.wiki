@@ -1,4 +1,18 @@
- ## Test y Metricas
+   ## Herramientas 
+  > #### front-end
+  >  @testing-library/jest-dom
+  >
+  >  @testing-library/react
+  >  @testing-library/react-hooks
+  >  @testing-library/user-event
+  >
+  >  enzyme
+
+  > #### back-end
+  > chai ,  mocha  , supertest
+
+
+## Test y Metricas
 
  
 Para ejecutar las pruebas debe estar en la raíz de cada proyecto (Client y Server) y ejecutar el siguiente comando 
@@ -31,15 +45,3 @@ El anterior comando genera una carpeta dentro de la siguiente ruta client\covera
   
 
 
-  ## Para las pruebas se usaron las siguientes tecnologías 
-  > #### front-end
-  >  @testing-library/jest-dom
-  >
-  >  @testing-library/react
-  >  @testing-library/react-hooks
-  >  @testing-library/user-event
-  >
-  >  enzyme
-
-  > #### back-end
-  > chai ,  mocha  , supertest
