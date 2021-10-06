@@ -20,8 +20,8 @@
 			- **hooks** _Carpeta que contien los Hooks personalizados_
 			- **model** _Carpeta que contien los Tipados de la aplicacion_
 			- **shared** _Carpeta que contien Recusrsos compartidos dentro de la Aplicación_
-			 - **components** _Carpeta que contien componentes compartidos_
-			 - **Router** _Archivo de Configuracion de Rutas_
+			  - **components** _Carpeta que contien componentes compartidos_
+			  - **Router** _Archivo de Configuracion de Rutas_
 			- **App.tsx** _Componente Principal_
 		- **.eslintrc.json** _Archivo de Configuración Eslint rules_
 		- **generate-react-cli.json** _Configuración para crear componentes con CLI_
