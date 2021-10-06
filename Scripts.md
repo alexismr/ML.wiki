@@ -32,7 +32,7 @@ npm run build
 #### Ejecuta test
 ```js
 npm run test //ejecuta set de pruebas
-npm run ject//ejecuta set de pruebas y permite opcoines de desarrollo
+npm run ject//ejecuta set de pruebas y permite opciones de desarrollo
 npm run ject:coverage //genera reporte de coverage 
 ```
 ## Servidor
